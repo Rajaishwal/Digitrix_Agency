@@ -1,0 +1,169 @@
+body, html, #root {
+	margin: 0;
+	padding: 0;
+	background: #232323;
+	font-family: 'Inter', sans-serif;
+	min-height: 100vh;
+}
+
+.app-bg {
+	min-height: 100vh;
+	background: #232323;
+	padding: 32px 0;
+}
+
+.assignment-title {
+	color: #bdbdbd;
+	font-size: 18px;
+	margin-left: 48px;
+	margin-bottom: 24px;
+}
+
+.main-content {
+	background: #fff;
+	border-radius: 8px;
+	margin: 0 auto;
+	max-width: 90vw;
+	min-height: 80vh;
+	box-shadow: 0 8px 32px rgba(0,0,0,0.12);
+	padding: 0 0 32px 0;
+}
+
+.header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 32px 48px 0 48px;
+	background: transparent;
+}
+
+.logo {
+    position: relative;
+    left: 14rem;
+	font-weight: 600;
+	font-size: 20px;
+	color: #232323;
+}
+
+.nav {
+	display: flex;
+	gap: 32px;
+}
+
+.nav a {
+	color: #232323;
+	text-decoration: none;
+	font-size: 15px;
+	font-weight: 500;
+	transition: color 0.2s;
+}
+
+.nav a:hover {
+	color: #5b21b6;
+}
+
+.quote-btn {
+    position: relative;
+    left: -15rem;
+	background: #4f46e5;
+	color: #fff;
+	border: none;
+	border-radius: 6px;
+	padding: 10px 28px;
+	font-size: 15px;
+	font-weight: 500;
+	cursor: pointer;
+	transition: background 0.2s;
+}
+
+.quote-btn:hover {
+	background: #3730a3;
+}
+
+.hero {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 48px 48px 0 48px;
+	min-height: 400px;
+	position: relative;
+}
+
+.hero-text {
+    position: relative;
+    left: 14rem;
+	max-width: 480px;
+}
+
+
+.hero-text h2 {
+	font-size: 2.5rem;
+	font-weight: 700;
+	color: #232323;
+	margin-bottom: 18px;
+	line-height: 1.1;
+}
+
+.hero-text p {
+	color: #6b7280;
+	font-size: 1rem;
+	margin-bottom: 24px;
+}
+
+
+.hero-cta {
+	background: #4f46e5;
+	color: #fff;
+	border: none;
+	border-radius: 6px;
+	padding: 12px 32px;
+	font-size: 16px;
+	font-weight: 500;
+	cursor: pointer;
+	margin-bottom: 16px;
+	transition: background 0.2s;
+	margin-top: 8px;
+}
+
+.hero-cta:hover {
+	background: #3730a3;
+}
+
+.hero-link {
+	color: #232323;
+	font-size: 13px;
+	margin-top: 12px;
+	letter-spacing: 1px;
+}
+
+.hero-image {
+	position: relative;
+	min-width: 440px;
+	min-height: 520px;
+	display: flex;
+	align-items: flex-end;
+	justify-content: flex-start;
+    top: 8rem;
+	left: -15rem;
+}
+
+.main-hero-img {
+	max-width: 420px;
+	width: 420px;
+	height: 520px;
+	object-fit: cover;
+	position: relative;
+	z-index: 2;
+}
+
+.hero-bg-svg {
+	z-index: 1;
+}
+
+.hero-dot-bg {
+	z-index: 3;
+}
+
+.hero-red-bg {
+	z-index: 0;
+}
